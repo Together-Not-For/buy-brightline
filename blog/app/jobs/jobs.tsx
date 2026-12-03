@@ -19,10 +19,10 @@ export const jobListings: Job[] = [
     url: '/pdfs/communications-intern.pdf',
     description: "Like to write and tell moving stories? Apply!",
   },
-  {
-    id: 'intern',
-    title: 'Organizing & Campaign Manager',
-    url: '/pdfs/campaign-manager.pdf',
-    description: "We're looking for a campaign manager to work alongside our leader to help us build up this campaign and make some noise.",
-  },
+  // {
+  //   id: 'intern',
+  //   title: 'Organizing & Campaign Manager',
+  //   url: '/pdfs/campaign-manager.pdf',
+  //   description: "We're looking for a campaign manager to work alongside our leader to help us build up this campaign and make some noise.",
+  // },
 ];
