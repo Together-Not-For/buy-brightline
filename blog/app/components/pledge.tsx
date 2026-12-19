@@ -69,10 +69,10 @@ export default function Pledge({ count }: { count?: number }) {
     return (
       <div className="text-center py-6" role="status">
         <p className="font-script text-6xl leading-none text-sun">Thank you!</p>
-        <h2 className="mt-4 font-display font-black text-4xl">You signed the pledge.</h2>
+        <h2 className="mt-4 font-display font-black text-4xl">Now let's grow the movement:</h2>
         <p className="mt-3 mx-auto max-w-lg text-lg leading-relaxed">
-          Now help us show Florida's leaders that riders are organized: share the pledge and follow{" "}
-          <a href="https://instagram.com/buybrightline" className="font-bold text-white">@buybrightline</a>.
+          Follow{" "}
+          <a href="https://instagram.com/buybrightline" className="font-bold text-white">@buybrightline</a> & share the pledge!
         </p>
       </div>
     )
@@ -84,7 +84,7 @@ export default function Pledge({ count }: { count?: number }) {
       <div className="min-w-0">
         <h2 className="bb-h2 text-sun">Sign the pledge</h2>
         <p className="mt-6 text-[clamp(18px,1.6vw,21px)] leading-normal">
-          Tell Florida's leaders to use our tax dollars to buy Brightline and make it public.
+          Tell Florida's leaders to use our tax dollars to buy Brightline's rail and make it public.
         </p>
         {count != null && (
           <p className="mt-5 inline-block rounded-full bg-sun text-deepnavy px-4 py-2 text-[15px] font-bold">
@@ -123,7 +123,7 @@ export default function Pledge({ count }: { count?: number }) {
           <textarea
             id="pledge-why"
             rows={2}
-            placeholder="A public train, with cheaper rates, would make life better. I could see family more often, and skip wasting time and gas sitting in traffic"
+            placeholder="If Florida bought Brightline's rail, we could get cheaper fares and better connections to Amtrak, SunRail, Tri-Rail, and beyond. I could see my family more often and stop wasting time and gas in traffic."
             className={inputClass}
             {...submitForm.getInputProps("improvement")}
           />

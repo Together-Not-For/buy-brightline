@@ -22,10 +22,10 @@ export function BankruptSection() {
             It carries more than 3 million riders a year between Miami and Orlando, but billions in high-interest private debt forced its holding company into bankruptcy. Brightline's future should be decided by Floridians, not its creditors.
           </p>
           <p className="mt-5 text-[clamp(18px,1.6vw,21px)] leading-relaxed">
-            Buying Brightline could spark a statewide rail system that one day runs from Pensacola to the Keys. This is a rare chance to solve a problem every Floridian faces and build something that serves the Sunshine State for generations.
+            Buying Brightline's rail and making it public could spark a statewide rail system that one day runs from Pensacola to the Keys. This is a rare chance to solve a problem every Floridian faces and build something that serves the Sunshine State for generations.
           </p>
           <p className="mt-8 text-[clamp(18px,1.6vw,21px)] leading-relaxed">
-            Florida should buy Brightline and run it for <u>Floridians</u>, not shareholders. We deserve affordable, accessible ways to travel move through our state.
+            Florida should buy Brightline's rail and run it for <u>Floridians</u>, not shareholders. We deserve affordable, accessible ways to move through our state.
           </p>
         </div>
       </div>

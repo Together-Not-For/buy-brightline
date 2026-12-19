@@ -2,15 +2,15 @@
 const steps = [
   {
     title: 'Study buying Brightline',
-    blurb: 'Get the state legislature to pass legislation directing state agencies to study how buying Brightline would work and support regional public transit plans.',
+    blurb: "Get the state legislature to pass a bill to study how buying Brightline's rail would work and support regional public transit plans.",
   },
   {
     title: 'Pass the Buy Brightline Act',
-    blurb: "The law would direct the state use its reserves to buy Brightline.",
+    blurb: "The law would direct the state use its reserves to buy Brightline's rail.",
   },
   {
     title: 'Operate rail like our roads',
-    blurb: 'Fund and maintain the rail as public infrastructure, just like our highways, with fares working Floridians can afford. One day, expand the rail statewide, from Pensacola to the Keys.',
+    blurb: 'Fund and maintain the rail as public infrastructure, just like our highways, with fares working Floridians can afford. Integrate the rail with Amtrak, Tri-Rail, and SunRail, and eventually expand it, to run from Pensacola to the Keys.',
   },
 ]
 

@@ -10,9 +10,12 @@ type Endorser = {
 
 // Add organizations here as they sign the organizational pledge.
 // Example: { name: 'Example Transit Coalition', url: 'https://example.org', logo: '/endorsers/example.png' },
-const endorsers: Endorser[] = [{
-  name: 'Walkable Volusia', url: 'https://walkablevolusia.org', logo: '/Walkable-Volusia-Logo-2.png'
-}]
+const endorsers: Endorser[] = [
+  {name: 'Walkable Volusia', url: 'https://walkablevolusia.org', logo: '/Walkable-Volusia-Logo-2.png'},
+  {name: 'SunRail Sluts', url: 'https://www.instagram.com/sunrailsluts/', logo: '/SunRail-Sluts-Logo.png'},
+  {name: 'Sunrise Orlando', url: 'https://www.sunriseorlandofl.org/star', logo: '/SunRise-Orlando-Logo.png'}
+
+]
 
 // Show a few empty slots while the list is short, so the wall reads as an invitation
 const MIN_TILES = 1
@@ -49,7 +52,7 @@ export function EndorsementsSection() {
           <Link href="/organizations" className="bb-pill">Sign on</Link>
         </div>
         <p className="mt-6 max-w-[680px] text-[clamp(18px,1.6vw,21px)] leading-relaxed">
-          Organizations across Florida are calling on the state to buy Brightline and run it for the people.
+          Organizations across Florida are calling on the state to buy Brightline's rail and run it for the people.
         </p>
 
         <ul className="mt-[clamp(32px,4vw,48px)] grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-[clamp(12px,2vw,24px)] list-none p-0">
