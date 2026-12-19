@@ -6,11 +6,11 @@ import { useState } from 'react';
 const faqs = [
   {
     q: 'Why is Brightline going bankrupt?',
-    a: 'Brightline is carrying around $7 billion in debt because "operating results lagged behind original projections." High construction costs and lower-than-project ridership has made it difficult for Brightline to reach profitability. In May 2026, the company disclosed "substantial doubt" about its ability to continue as a going concern — the same language Spirit Airlines used before it collapsed.',
+    a: 'Brightline is carrying around $7 billion in debt because "operating results lagged behind original projections." High interest rates and lower-than-project ridership has made it difficult for Brightline to reach profitability. In May 2026, the company disclosed "substantial doubt" about its ability to continue as a going concern — the same language Spirit Airlines used before it collapsed.',
   },
   {
-    q: 'How would Florida buy Brightline?',
-    a: "Florida currently holds over $16 billion in budget reserves. A fraction of that could retire Brightline\'s debt and transfer ownership to a public authority — similar to how states and cities own commuter rail systems like MARC, Caltrain, and South Florida's Tri-Rail.",
+    q: "How would Florida buy Brightline's rail?",
+    a: "Florida currently holds over $16 billion in budget reserves. A fraction of that could retire Brightline\'s debt and in transfer ownership of Brightline's rail to a public authority — similar to how states and cities own commuter rail systems like MARC, Caltrain, and South Florida's Tri-Rail.",
   },
   // {
   //   q: 'What happens if we do nothing?',
@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: 'What does signing the pledge actually do?',
-    a: 'Your name will appear alongside hundreds of Floridians when we present the pledge to Florida lawmakers like Senate President Jim Boyd and House Speaker Sam Garrison, who control how our tax dollars are spent. The more signers we have, the stronger our case that Floridians want public ownership of Brightline.',
+    a: "Your name will appear alongside hundreds of Floridians when we present the pledge to Florida lawmakers like Senate President Jim Boyd and House Speaker Sam Garrison, who control how our tax dollars are spent. The more signers we have, the stronger our case that Floridians want public ownership of Brightline's rail.",
   },
 ]
 

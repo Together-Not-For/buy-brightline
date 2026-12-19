@@ -2,9 +2,9 @@
 import { Starburst } from './starburst'
 
 const stats = [
-  { number: '$0.5', unit: 'Billion', label: 'To support Brightline', note: 'Public dollars Floridians have already invested.' },
+  { number: '$500', unit: 'Million', label: 'In taxpayer funds to support Brightline', note: 'Public dollars Floridians have already invested into Brightline, its rail, and stations.' },
   { number: '$16', unit: 'Billion', label: "In Florida's reserves", note: 'Money the state is sitting on right now.' },
-  { number: '$2.2', unit: 'Billion', label: 'To buy it outright', note: 'The projected cost for Florida to own Brightline.' },
+  { number: '$2.2', unit: 'Billion', label: "To buy Brightline outright", note: "The projected cost for Florida to own Brightline." },
 ]
 
 export function StatsSection() {

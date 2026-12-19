@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, type FormEvent } from 'react'
+import Link from 'next/link'
 
 const ORG_TYPES = [
   'Labor union',
@@ -72,7 +73,7 @@ export default function LawmakerSignon() {
       <div className="text-center py-4" role="status">
         <p className="font-script text-6xl leading-none text-flameink">Welcome aboard!</p>
         <p className="mt-5 mx-auto max-w-[520px] text-lg leading-relaxed">
-          Thanks for signing!
+          Thanks for signing! Follow us on Instagram - <a href="instagram.com/buybrightline">@buybrightline</a>
         </p>
       </div>
     )
