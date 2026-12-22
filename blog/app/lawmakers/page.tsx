@@ -7,7 +7,7 @@ import { endorsers } from './endorsers'
 
 export const metadata = {
   title: "Study Sign-on Letter",
-  description: 'Add your name to the lawmaker requesting Senate President Boyd and House Speaker Garrison directing FDOT and OPAGGA to conduct the Brightline rail study.',
+  description: 'Add your name to the lawmaker requesting Senate President Boyd and House Speaker Garrison directing FDOT and OPPAGA to conduct the Brightline rail study.',
 }
 
 // Empty "Your organization here" tiles fill the wall until it has this many endorsers
@@ -53,7 +53,7 @@ export default function OrganizationsPage() {
         <div className="bb-wrap">
           <h2 className="bb-h2 text-flameink text-center">Lawmakers on board</h2>
           <p className="mt-5 mx-auto max-w-[620px] text-center text-[clamp(18px,1.6vw,21px)] leading-relaxed">
-            Join the signatures calling for the Brightline rail study.
+            Join the signatories calling for the Brightline rail study.
           </p>
           <ul className="mt-[clamp(32px,4vw,48px)] grid grid-cols-2 min-[860px]:grid-cols-4 gap-[clamp(12px,2vw,24px)] list-none p-0">
             {endorsers.map((e) => {

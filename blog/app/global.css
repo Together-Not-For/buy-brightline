@@ -93,78 +93,335 @@
 .bb-r {
   border-radius: 28px;
 }
-/* Our plan: a rail line with three stops (horizontal on wide screens, vertical on phones) */
-.bb-line {
+/* Our plan: winding route (snake on wide screens, one straight line below 1040px) */
+.bb-plan {
+  margin-top: clamp(64px, 6vw, 80px);
+}
+.bb-plan-list {
   list-style: none;
-  margin-left: 0;
-  margin-right: 0;
+  margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+}
+.bb-plan-dot {
   position: relative;
-}
-.bb-line::before {
-  content: '';
-  position: absolute;
-  left: 16.667%;
-  right: 16.667%;
-  top: 34px;
-  height: 10px;
-  border-radius: 5px;
-  background: #fa8238;
-}
-.bb-stop {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 22px;
-  min-width: 0;
-}
-.bb-dot {
+  z-index: 1;
   flex: none;
-  width: 78px;
-  height: 78px;
-  border-radius: 50%;
-  background: #fff;
-  border: 9px solid #0c2342;
   box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: center;
+  border: 9px solid #0c2342;
+  border-radius: 50%;
+  background: #fff;
+  color: #0c2342;
   font-family: var(--font-display), Georgia, serif;
   font-weight: 900;
-  font-size: 28px;
+  line-height: 1;
+}
+.bb-plan-stop-backup .bb-plan-dot {
+  background: #0c2342;
+  color: #fff6e6;
+}
+.bb-plan-stop[aria-current] .bb-plan-dot {
+  background: #fa8238;
   color: #0c2342;
+  box-shadow: 0 0 0 6px #fdd57f;
 }
-.bb-stop-blurb {
-  max-width: 320px;
-  margin-left: auto;
-  margin-right: auto;
+.bb-plan-label {
+  position: relative;
 }
-@media (max-width: 720px) {
-  .bb-line {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 36px;
+.bb-plan-heading {
+  text-wrap: balance;
+}
+.bb-plan-title {
+  display: inline;
+  margin: 0;
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 900;
+  line-height: 1.12;
+  text-transform: uppercase;
+}
+.bb-plan-here {
+  width: max-content;
+  padding: 5px 14px 6px;
+  border-radius: 999px;
+  background: #fa8238;
+  color: #0c2342;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.bb-plan-note {
+  font-size: 17px;
+  line-height: 1.45;
+}
+.bb-plan-note p + p {
+  margin-top: 12px;
+}
+.bb-plan-note strong {
+  font-weight: 700;
+}
+
+@media (max-width: 1039.98px) {
+  .bb-plan {
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
   }
-  .bb-line::before {
-    left: 34px;
-    right: auto;
+  .bb-plan-road,
+  .bb-plan-info,
+  .bb-plan-aside {
+    display: none;
+  }
+  .bb-plan-stop {
+    position: relative;
+    display: flex;
+    gap: 14px;
+    padding-bottom: 34px;
+  }
+  .bb-plan-stop:last-child {
+    padding-bottom: 0;
+  }
+  .bb-plan-dot {
+    width: 48px;
+    height: 48px;
+    border-width: 6px;
+    font-size: 21px;
+  }
+  .bb-plan-label {
+    flex: 1;
+    min-width: 0;
+    padding-top: 10px;
+  }
+  .bb-plan-here {
+    margin-bottom: 8px;
+  }
+  .bb-plan-title {
+    font-size: 22px;
+  }
+  .bb-plan-note {
+    margin-top: 6px;
+  }
+  /* Dotted line between stops */
+  .bb-plan-stop::before,
+  .bb-plan-fork::before {
+    content: '';
+    position: absolute;
+    left: 19px;
+    top: 50px;
     width: 10px;
-    height: auto;
-    top: 39px;
-    bottom: 39px;
+    height: calc(100% - 52px);
+    background: radial-gradient(circle, #fa8238 4.2px, transparent 4.8px) center top / 10px 14px space;
   }
-  .bb-stop {
-    flex-direction: row;
+  .bb-plan-stop:last-child::before {
+    display: none;
+  }
+  /* Back-up plan panel */
+  .bb-plan-fork {
+    position: relative;
+    padding: 0 0 34px 42px;
+  }
+  .bb-plan-fork::before {
+    top: 0;
+    height: 100%;
+  }
+  .bb-plan-panel {
+    padding: 16px 16px 18px;
+    border-radius: 14px;
+    background: #fee7b8;
+  }
+  .bb-plan-caption {
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-style: italic;
+  }
+  .bb-plan-stop-backup,
+  .bb-plan-stop-backup:last-child {
+    gap: 12px;
+    padding-bottom: 24px;
+  }
+  .bb-plan-stop-backup::before,
+  .bb-plan-stop-backup:last-child::before {
+    display: block;
+    left: 13px;
+    top: 38px;
+    height: calc(100% - 40px);
+    background: radial-gradient(circle, #0c2342 3.3px, transparent 3.9px) center top / 10px 13px space;
+  }
+  .bb-plan-stop-backup .bb-plan-dot {
+    width: 36px;
+    height: 36px;
+    border-width: 5px;
+    font-size: 16px;
+  }
+  .bb-plan-stop[aria-current].bb-plan-stop-backup .bb-plan-dot {
+    box-shadow: 0 0 0 5px #fff6e6;
+  }
+  .bb-plan-stop-backup .bb-plan-label {
+    padding-top: 4px;
+  }
+  .bb-plan-stop-backup .bb-plan-title {
+    font-size: 18px;
+  }
+  .bb-plan-skip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .bb-plan-skip svg {
+    flex: none;
+    fill: none;
+    stroke: #0c2342;
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+@media (min-width: 1040px) {
+  .bb-plan {
+    position: relative;
+    height: 655px;
+  }
+  .bb-plan-caption,
+  .bb-plan-skip {
+    display: none;
+  }
+  .bb-plan-road {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .bb-plan-road path {
+    fill: none;
+    stroke-linecap: round;
+  }
+  .bb-plan-road-main {
+    stroke: #fa8238;
+    stroke-width: 9;
+    stroke-dasharray: 0 17;
+  }
+  .bb-plan-road-backup {
+    stroke: #0c2342;
+    stroke-width: 7;
+    stroke-dasharray: 0 15;
+  }
+  /* Stops are pinned to the route above; move both together */
+  .bb-plan-stop {
+    position: absolute;
+    width: 270px;
+    margin-left: -135px;
+    text-align: center;
+  }
+  .bb-plan-stop[data-step='1'] { top: 0; left: 42.86%; }
+  .bb-plan-stop[data-step='2'] { top: 0; left: 72.3%; }
+  .bb-plan-stop[data-step='3'] { top: 301px; left: 72.3%; }
+  .bb-plan-stop[data-step='4'] { top: 301px; left: 42.86%; }
+  .bb-plan-stop[data-step='5'] { top: 491px; left: 42.86%; }
+  .bb-plan-stop[data-step='6'] { top: 491px; left: 72.3%; }
+  .bb-plan-stop[data-step='A'] { top: 7px; left: 16.96%; }
+  .bb-plan-stop[data-step='B'] { top: 183px; left: 16.96%; }
+  .bb-plan-dot {
+    width: 78px;
+    height: 78px;
+    margin: 0 auto 12px;
+    font-size: 28px;
+  }
+  .bb-plan-stop-backup .bb-plan-dot {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 10px;
+    border-width: 8px;
+    font-size: 24px;
+  }
+  .bb-plan-heading {
+    margin: 0 -20px;
+  }
+  .bb-plan-title {
+    font-size: clamp(23px, 2.1vw, 27px);
+  }
+  .bb-plan-stop-backup .bb-plan-title {
+    font-size: clamp(18px, 1.6vw, 20px);
+  }
+  .bb-plan-here {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 106px);
+    transform: translateX(-50%);
+  }
+  .bb-plan-stop-backup .bb-plan-here {
+    bottom: calc(100% + 97px);
+  }
+  .bb-plan-aside {
+    margin-top: 4px;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.3;
+  }
+  .bb-plan-info {
+    position: relative;
+    width: 26px;
+    height: 26px;
+    margin-left: 4px;
+    padding: 0;
+    border: 2px solid #c9520f;
+    border-radius: 50%;
+    background: #fff6e6;
+    color: #0c2342;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    vertical-align: 3px;
+    cursor: pointer;
+  }
+  /* Larger click area than the visible circle */
+  .bb-plan-info::after {
+    content: '';
+    position: absolute;
+    inset: -9px;
+  }
+  .bb-plan-info:hover,
+  .bb-plan-info[aria-expanded='true'] {
+    border-color: #0c2342;
+    background: #0c2342;
+    color: #fff;
+  }
+  .bb-plan-info:focus-visible {
+    outline: 3px solid #0c2342;
+    outline-offset: 2px;
+  }
+  .bb-plan-note {
+    display: none;
+    position: absolute;
+    z-index: 3;
+    top: calc(100% + 4px);
+    left: -35px;
+    right: -35px;
+    padding: 16px 18px;
+    border-radius: 10px;
+    background: #0c2342;
+    color: #fff6e6;
     text-align: left;
   }
-  .bb-stop-blurb {
-    margin-left: 0;
+  .bb-plan-note[data-open='true'] {
+    display: block;
+  }
+  .bb-plan-note a {
+    color: #ffd478;
+  }
+  /* The bottom row opens upward so notes stay inside the section */
+  .bb-plan-stop[data-step='5'] .bb-plan-note,
+  .bb-plan-stop[data-step='6'] .bb-plan-note {
+    top: auto;
+    bottom: calc(100% + 96px);
   }
 }
+
 @media (max-width: 420px) {
   .bb-pill-sm {
     padding: 10px 14px;
