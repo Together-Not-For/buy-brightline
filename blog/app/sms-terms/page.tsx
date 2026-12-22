@@ -26,15 +26,14 @@ export default function SMSTerms() {
               Mobile Messaging Terms and Conditions
             </h1>
             <p className="mb-8 italic text-gray-500">
-        Last modified: July 1, 2026
+        Last modified: December 22, 2026
       </p>
  
       <section className="space-y-4 leading-relaxed">
         <p>
-          The Buy Brightline campaign (&ldquo;<strong>CAMPAIGN</strong>,&rdquo;
-          &ldquo;<strong>We</strong>,&rdquo; &ldquo;<strong>Us</strong>,&rdquo;
-          &ldquo;<strong>Our</strong>&rdquo;) is offering a mobile messaging
-          program (the &ldquo;<strong>Program</strong>&rdquo;), subject to
+          Buy Brightline is a campaign of A Better Florida, Inc., a Florida 501(c)(4) nonprofit organization  (&ldquo;<strong>"CAMPAIGN"</strong>&rdquo;,
+          &ldquo;<strong>"US"</strong>&rdquo;, <strong>"WE"</strong>&rdquo;, or &ldquo;<strong>"OUR"</strong>&rdquo;)
+          is offering a mobile messaging program (the &ldquo;<strong>Program</strong>&rdquo;), subject to
           these Mobile Messaging Terms and Conditions (the &ldquo;
           <strong>Terms</strong>&rdquo;). If you do not wish to continue
           participating in the program or no longer agree to these Terms, you
@@ -53,9 +52,8 @@ export default function SMSTerms() {
             these Terms apply to your participation in the Program. By
             opting-in{" "}
             <strong>
-              you agree to receive autodialed marketing mobile messages and
-              you understand that your consent to be contacted in this method
-              is not required to make any purchase from Us.
+              you agree to receive recurring automated text messages, including donation requests.
+              Consent is not a condition of signing the pledge, making a donation, or making a purchase.
             </strong>
           </li>
           <li>

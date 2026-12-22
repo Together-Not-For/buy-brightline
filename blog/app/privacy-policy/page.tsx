@@ -33,10 +33,12 @@ export default function PrivacyPolicy() {
         <div>
           <h2 className="mb-2 text-xl font-semibold">Introduction</h2>
           <p>
-            The Buy Brightline campaign (&ldquo;<strong>CAMPAIGN</strong>&rdquo;,
-            &ldquo;<strong>US</strong>&rdquo; or &ldquo;<strong>We</strong>&rdquo;)
-            respects your privacy and is committed to protecting it through our
-            compliance with this policy.
+            Buy Brightline is a campaign of A Better Florida, Inc., a Florida
+            501(c)(4) nonprofit organization (&ldquo;<strong>CAMPAIGN</strong>&rdquo;,
+            &ldquo;<strong>we</strong>&rdquo;, &ldquo;<strong>us</strong>&rdquo;,
+            or &ldquo;<strong>our</strong>&rdquo;). We respect your privacy and
+            are committed to protecting it through our compliance with this
+            policy.
           </p>
           <p className="mt-3">
             This policy describes the types of information we may collect from
@@ -65,8 +67,8 @@ export default function PrivacyPolicy() {
           <p className="mt-3">It does not apply to information collected by:</p>
           <ul className="ml-6 list-disc space-y-1">
             <li>
-              Us offline or through any other means, including on any other
-              website operated by CAMPAIGN or any third party; or
+              Us through any other website, unless that website links to
+              this policy; or
             </li>
             <li>
               Any third party, including through any application or content
@@ -107,7 +109,7 @@ export default function PrivacyPolicy() {
             under 13 without verification of parental consent, we will delete
             that information. If you believe we might have any information
             from or about a child under 13, please contact us at
-            helloo@buybrightline.com (with a reference to Children Under the
+            hello@buybrightline.com (with a reference to Children Under the
             Age of 13).
           </p>
           <p className="mt-3">
@@ -139,12 +141,11 @@ export default function PrivacyPolicy() {
               as political affiliation, employment information (occupation
               and employer), demographic information, your telephone
               carrier&rsquo;s name, and the date, time and content of your
-              messages, as well as other information that you provide;
-              and/or
+              messages, as well as other information that you provide; and
             </li>
             <li>
-              Automatically generated information that is non-personally
-              identifiable information. This information is generated
+              Automatically generated information, which we do not use on its
+              own to identify you by name. This information is generated
               automatically while you are visiting the Website or elsewhere
               on the internet when our advertisements are served, also known
               as log files. This data includes, but is not limited to,
@@ -163,15 +164,12 @@ export default function PrivacyPolicy() {
               address of the device you use to connect to the Internet. We
               use this information to determine the general physical
               location of the device and understand from what regions of the
-              world our Website visitors come. We also may use your
-              non-personally identifiable information to enhance our Site.
+              world our Website visitors come. We also may use this information to improve our Website.
             </li>
             <li>
-              All Website users remain anonymous unless they choose to give
-              us their personal information. You may elect not to allow us to
-              collect and use this non-personally identifiable data as part
-              of our service by following the Opt Out procedures described
-              below.
+              You can visit most of our Website without giving us your name or
+              contact information. To limit automatic data collection, see
+              Opt Out below.
             </li>
           </ul>
           <p className="mt-3">We collect this information:</p>
@@ -275,16 +273,16 @@ export default function PrivacyPolicy() {
               including your IP address, operating system, and browser type.
             </li>
           </ul>
-          <p className="mt-3">
+          {/* <p className="mt-3">
             We also may use these technologies to collect information about
             your online activities over time and across third-party websites
             or other online services (behavioral tracking).
-          </p>
+          </p> */}
           <p className="mt-3">
-            The information we collect automatically is only statistical data
-            and does not include personal information, but we may maintain it
-            or associate it with personal information we collect in other
-            ways or receive from third parties. It helps us to improve our
+            The information we collect automatically is mostly statistical,
+            but it can include identifiers such as your IP address, and we
+            may associate it with personal information you provide to us. It
+            helps us to improve our
             Website and to deliver a better and more personalized service,
             including by enabling us to:
           </p>
@@ -295,11 +293,12 @@ export default function PrivacyPolicy() {
               customize our Website according to your individual interests.
             </li>
             <li>Speed up your searches.</li>
-            <li>
-              Recognize you when you return to our Website. The technologies
-              we use for this automatic data collection may include:
-            </li>
+            <li>Recognize you when you return to our Website.</li>
           </ul>
+          <p className="mt-3">
+            The technologies we use for this automatic data collection may
+            include:
+          </p>
           <ul className="ml-6 list-disc space-y-2 mt-2">
             <li>
               <strong>Cookies (or browser cookies).</strong> A cookie is a
@@ -311,29 +310,19 @@ export default function PrivacyPolicy() {
               refuse cookies, our system will issue cookies when you direct
               your browser to our Website.
             </li>
-            <li>
-              <strong>Flash Cookies.</strong> Certain features of our Website
-              may use local stored objects (or Flash cookies) to collect and
-              store information about your preferences and navigation to,
-              from, and on our Website. Flash cookies are not managed by the
-              same browser settings as are used for browser cookies.
-            </li>
+            
             <li>
               <strong>Web Beacons.</strong> Pages of the Website and our
               e-mails may contain small electronic files known as web beacons
               (also referred to as clear gifs, pixel tags, and single-pixel
-              gifs) that permit the Company, for example, to count users who
+              gifs) that permit us, for example, to count users who
               have visited those pages or opened an email and for other
               related website statistics (for example, recording the
               popularity of certain website content and verifying system and
               server integrity).
             </li>
           </ul>
-          <p className="mt-3">
-            We do not collect personal information automatically, but we may
-            tie this information to personal information about you that we
-            collect from other sources or you provide to us.
-          </p>
+          
         </div>
  
         <div>
@@ -349,12 +338,11 @@ export default function PrivacyPolicy() {
               request from us;
             </li>
             <li>
-              To send you CAMPAIGN and affiliated organizations&rsquo;
-              marketing, promotional, e-mails, messages, and other
-              correspondence and notifications;
+              To send you e-mails, messages, and other correspondence and
+              notifications from CAMPAIGN;
             </li>
             <li>
-              To send you campaign updates, event reminders, calls to action, surveys, and donation requests, and other information as it becomes relevant;
+              To send you campaign updates, event reminders, calls to action, surveys, and donation requests;
             </li>
             <li>To fulfill any other purpose for which you provide it;</li>
             <li>
@@ -370,39 +358,38 @@ export default function PrivacyPolicy() {
             </li>
             <li>
               To notify you about changes to our Website or any products or
-              services we offer or provide though it;
+              services we offer or provide through it;
             </li>
             <li>In any other way we may describe when you provide the information;</li>
             <li>
-              Subject to applicable contractual or legal restrictions, it is
-              necessary in connection with a sale of or dissolution of all or
+              Subject to applicable contractual or legal restrictions and to
+              the Text Messaging Privacy section below, as necessary in
+              connection with a sale of or dissolution of all or
               substantially all of the assets of CAMPAIGN or the merger of
               CAMPAIGN into another entity or any consolidation, share
               exchange, combination, reorganization, or like transaction in
               which CAMPAIGN is not the survivor;
             </li>
-            <li>
+            {/* <li>
               Subject to applicable contractual or legal restrictions, in
               connection with the sale, exchange, donation, or gift of
-              Website user information and related data to a broker,
-              coalition partner, other non-profit or for-profit entity, or
+              Website user information and related data to a coalition partner or other non-profit, or
               affiliated organization;
+            </li> */}
+            <li>
+              For research and to understand how our Website and outreach
+              perform;
             </li>
             <li>
-              For research purposes, for marketing/promotional purposes
-              and/or to provide anonymous reporting for Third Party
-              Platforms, etc;
-            </li>
-            <li>
-              It is necessary to disclose in order to protect or defend our
+              As necessary to protect or defend our
               rights or property or those of our users;
             </li>
             <li>
-              It is necessary to disclose in order to protect the personal
+              As necessary to protect the personal
               safety of our users or the public;
             </li>
             <li>
-              It is necessary for us to provide it to our attorneys,
+              As necessary to obtain advice or services from our attorneys,
               accountants, regulators, auditors or other advisors;
             </li>
             <li>
@@ -413,9 +400,8 @@ export default function PrivacyPolicy() {
             <li>For any other purpose with your consent.</li>
           </ul>
           <p className="mt-3">
-            We may also use your information to contact you about Our own and
-            third-parties&rsquo; products and services that may be of
-            interest to you. If you do not want us to use your information in
+            We may also use your information to contact you about CAMPAIGN
+            activities that may be of interest to you. If you do not want us to use your information in
             this way, please send an email to hello@buybrightline.com (with a
             reference to How You Use My Data).
           </p>
@@ -437,8 +423,10 @@ export default function PrivacyPolicy() {
           <ul className="ml-6 list-disc space-y-1">
             {/* <li>To our subsidiaries, affiliates, and agents.</li> */}
             <li>
-              To contractors, service providers, and other third parties we
-              use to support CAMPAIGN.
+              To contractors and service providers that help us operate
+              CAMPAIGN, such as providers of website hosting, data storage,
+              e-mail, text messaging, and payment processing. They may use
+              the information only to provide services to us.
             </li>
             {/* <li>
               To a successor entity in the event of a merger, divestiture,
@@ -452,8 +440,7 @@ export default function PrivacyPolicy() {
             <li>
               To fulfill the purpose for which you provide it. For example,
               if you give us an email address or a phone number by which to
-              contact you, we will send updates and alerts to you using that
-              contact information.
+              contact you, we will use it to send you the communications you signed up for. If you ask us to send your pledge to your state lawmakers, we will share your pledge and the information included with it with their offices.
             </li>
             <li>As required by federal and state law(s).</li>
             <li>For any other purpose disclosed by us when you provide the information.</li>
@@ -466,16 +453,13 @@ export default function PrivacyPolicy() {
               to respond to any government or regulatory request.
             </li>
             <li>
-              To enforce or apply our terms of use, Mobile Messaging Terms and
-              Conditions, and other agreements, including for billing and
+              To enforce or apply our terms of use, SMS Terms and Conditions, and other agreements, including for billing and
               collection purposes.
             </li>
             <li>
               If we believe disclosure is necessary or appropriate to protect
               the rights, property, or safety of CAMPAIGN, our users, or
-              others. This includes exchanging information with other
-              companies and organizations for the purposes of fraud
-              protection and credit risk reduction.
+              others.
             </li>
           </ul>
         </div>
@@ -560,8 +544,8 @@ export default function PrivacyPolicy() {
             <li>
               <strong>Text Messages:</strong> CAMPAIGN will use your mobile
               phone number to send you text messages upon your opt-in. These
-              text messages will include news alerts, event notification,
-              action reminders, and other similar updates. If you message us,
+              text messages will include campaign updates, event reminders,
+              calls to action, surveys, and donation requests. If you message us,
               we will share your messages with those within our organization
               who are most capable of addressing the issues contained in your
               message. We may archive your message for a certain period of
@@ -571,13 +555,17 @@ export default function PrivacyPolicy() {
             <li>
               <strong>Submitting your mobile phone number:</strong> Submitting
               your mobile phone number to opt-in to our SMS program
-              constitutes your express consent to receive autodialed messages
-              from CAMPAIGN. Text STOP to opt-out. Text HELP for support. For
+              and checking the opt-in box constitutes your express consent to
+              receive recurring automated text messages from CAMPAIGN,
+              including donation requests. Text STOP to opt-out. Text HELP for support. For
               further assistance please e-mail hello@buybrightline.com.
-              Message frequency may vary. Message and Data Rates may apply.
-              By opting-in you agree to receive autodialed marketing mobile
-              messages and you understand that your consent to be contacted
-              in this method is not required to make any purchase from us.
+              Message frequency varies. Message and data rates may apply.
+              Consent is not a condition of signing the pledge, making a
+              donation, or making a purchase. See our{" "}
+              <a href="/sms-terms" className="text-blue-600 underline">
+                SMS Terms and Conditions
+              </a>
+              .
             </li>
             <li>
               <strong>Suggesting the Site to a Friend:</strong> If you elect
@@ -588,12 +576,23 @@ export default function PrivacyPolicy() {
               friend a one-time e-mail inviting them to visit the Site or
               otherwise provide the information requested by you. CAMPAIGN
               will store and use this information in accordance with this
-              Privacy Policy. Your friend may contact www.buybrightline.com
-              to request the removal of this information from our databases.
+              Privacy Policy. Your friend may contact hello@buybrightline.com to request the removal of this information from our databases.
             </li>
           </ul>
         </div>
  
+        <div>
+          <h2 className="mb-2 text-xl font-semibold">Text Messaging Privacy</h2>
+          <p>
+            We do not sell, rent, or share mobile phone numbers or text
+            messaging opt-in data and consent with third parties or
+            affiliates for marketing or promotional purposes. We share this
+            information only with service providers that help us deliver our
+            text messages, or when required by law. This section controls over any
+            conflicting statement in this policy.
+          </p>
+        </div>
+
         <div>
           <h2 className="mb-2 text-xl font-semibold">
             Choices About How We Use and Disclose Your Information
@@ -612,18 +611,18 @@ export default function PrivacyPolicy() {
               inaccessible or not function properly.
             </li>
             <li>
-              <strong>Alerts regarding others by CAMPAIGN.</strong> If you do
+              <strong>E-mails and Texts from CAMPAIGN.</strong> If you do
               not wish to have your email address or telephone number used by
-              CAMPAIGN to promote our own or third parties&rsquo; events,
-              news alerts, or other services, you can opt-out by sending an
+              CAMPAIGN to promote our events, news alerts, or other
+              activities, you can opt out by sending an
               email to hello@buybrightline.com at any time. This can also be
               achieved by clicking the &ldquo;Unsubscribe&rdquo; link at the
               bottom of any email or texting the key word STOP.
             </li>
             <li>
-              We do not share, sell, or rent any of the information we
-              collect including text messaging originator opt-in data and
-              consent to any third party.
+              <strong>Sale of Information.</strong> We do not sell or rent
+              your personal information. We share it only as described in
+              this policy.
             </li>
             <li>
               California residents may have additional personal information
@@ -672,9 +671,9 @@ export default function PrivacyPolicy() {
             California residents to request certain information regarding
             our disclosure of personal information to third parties for
             their direct marketing purposes. To make such a request, please
-            send an email to info@buybrightline.com or write us at:
-            [MAILING ADDRESS] (with a reference to California Disclosure
-            Information).
+            send an email to hello@buybrightline.com or write us at:
+            A Better Florida, Inc., 2203 Gopher Tortoise Terrace, Oakland, FL
+            34787 (with a reference to California Disclosure Information).
           </p>
           <p className="mt-3">
             We will respond to such requests for information access within 30
@@ -690,16 +689,12 @@ export default function PrivacyPolicy() {
         <div>
           <h2 className="mb-2 text-xl font-semibold">Opt Out</h2>
           <p>
-            Overview: We may use non-personally identifiable information to
-            provide more relevant advertising and content. If you&rsquo;d
-            like to stop this Site from collecting certain types of
-            information that provide more tailored online ads and messages to
-            you, please click here. If you elect to opt out of this type of
-            advertising, we will place a cookie on your browser computer to
-            flag that we should not collect data to tailor advertising to
-            your browser. If you delete your cookies, install a new browser,
-            or use a different computer, you may need to revisit this page to
-            opt out.
+            You can limit automatic data collection by blocking or deleting
+            cookies in your browser settings. These choices apply only to the
+            browser and device you use to make them. You can also e-mail
+            hello@buybrightline.com with questions or requests about how we
+            use your information. To stop text messages, reply STOP. To stop
+            e-mails, use the unsubscribe link in any e-mail.
           </p>
         </div>
  
@@ -727,8 +722,8 @@ export default function PrivacyPolicy() {
           <p>
             We have implemented measures designed to secure your personal
             information from accidental loss and from unauthorized access,
-            use, alteration, and disclosure. All information you provide to
-            us is stored on our secure servers behind firewalls. Any payment
+            use, alteration, and disclosure. We store information using service providers that maintain their
+            own security measures. Any payment
             or donation transactions will be encrypted.
           </p>
           <p className="mt-3">
@@ -749,9 +744,8 @@ export default function PrivacyPolicy() {
             policy on this page with a notice that the privacy policy has
             been updated on the Website home page. If we make material
             changes to how we treat our users&rsquo; personal information, we
-            will notify you by email to the email address specified in your
-            account and a text message if you have consented to being
-            contacted in that method. The date the privacy policy was last
+            will notify you by email at the address you provided to us, if
+            any. The date the privacy policy was last
             revised is identified at the top of the page. You are
             responsible for ensuring we have an up-to-date active and
             deliverable email address for you, and for periodically visiting
@@ -785,7 +779,15 @@ export default function PrivacyPolicy() {
             privacy practices or register a complaint or concern, contact us
             at:
           </p>
-          <p className="mt-3">By e-mail at: hello@buybrightline.com</p>
+          <p className="mt-3">
+            A Better Florida, Inc.
+            <br />
+            2203 Gopher Tortoise Terrace
+            <br />
+            Oakland, FL 34787
+            <br />
+            hello@buybrightline.com
+          </p>
         </div>
       </section>
         </section>
