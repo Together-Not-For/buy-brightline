@@ -131,6 +131,7 @@
   position: relative;
 }
 .bb-plan-heading {
+  line-height: 1.12;
   text-wrap: balance;
 }
 .bb-plan-title {
@@ -282,9 +283,15 @@
 }
 
 @media (min-width: 1040px) {
+  /* Sized so the heading and all six steps fit on a laptop screen */
+  .bb-plan-sec {
+    padding-top: 28px;
+    padding-bottom: 56px;
+  }
   .bb-plan {
     position: relative;
-    height: 655px;
+    height: 480px;
+    margin-top: 54px;
   }
   .bb-plan-caption,
   .bb-plan-skip {
@@ -320,63 +327,66 @@
   }
   .bb-plan-stop[data-step='1'] { top: 0; left: 42.86%; }
   .bb-plan-stop[data-step='2'] { top: 0; left: 72.3%; }
-  .bb-plan-stop[data-step='3'] { top: 301px; left: 72.3%; }
-  .bb-plan-stop[data-step='4'] { top: 301px; left: 42.86%; }
-  .bb-plan-stop[data-step='5'] { top: 491px; left: 42.86%; }
-  .bb-plan-stop[data-step='6'] { top: 491px; left: 72.3%; }
-  .bb-plan-stop[data-step='A'] { top: 7px; left: 16.96%; }
-  .bb-plan-stop[data-step='B'] { top: 183px; left: 16.96%; }
+  .bb-plan-stop[data-step='3'] { top: 224px; left: 72.3%; }
+  .bb-plan-stop[data-step='4'] { top: 224px; left: 42.86%; }
+  .bb-plan-stop[data-step='5'] { top: 356px; left: 42.86%; }
+  .bb-plan-stop[data-step='6'] { top: 356px; left: 72.3%; }
+  .bb-plan-stop[data-step='A'] { top: 6px; left: 16.96%; }
+  .bb-plan-stop[data-step='B'] { top: 140px; left: 16.96%; }
   .bb-plan-dot {
-    width: 78px;
-    height: 78px;
-    margin: 0 auto 12px;
-    font-size: 28px;
-  }
-  .bb-plan-stop-backup .bb-plan-dot {
     width: 64px;
     height: 64px;
-    margin-bottom: 10px;
+    margin: 0 auto 8px;
     border-width: 8px;
     font-size: 24px;
+  }
+  .bb-plan-stop-backup .bb-plan-dot {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 8px;
+    border-width: 7px;
+    font-size: 20px;
   }
   .bb-plan-heading {
     margin: 0 -20px;
   }
   .bb-plan-title {
-    font-size: clamp(23px, 2.1vw, 27px);
+    font-size: 22px;
   }
   .bb-plan-stop-backup .bb-plan-title {
-    font-size: clamp(18px, 1.6vw, 20px);
+    font-size: 17px;
   }
   .bb-plan-here {
     position: absolute;
     left: 50%;
-    bottom: calc(100% + 106px);
+    bottom: calc(100% + 84px);
     transform: translateX(-50%);
+    padding: 4px 12px 5px;
+    font-size: 14px;
   }
   .bb-plan-stop-backup .bb-plan-here {
-    bottom: calc(100% + 97px);
+    bottom: calc(100% + 78px);
   }
   .bb-plan-aside {
-    margin-top: 4px;
-    font-size: 15px;
+    margin-top: 2px;
+    font-size: 14px;
     font-style: italic;
     line-height: 1.3;
   }
   .bb-plan-info {
     position: relative;
-    width: 26px;
-    height: 26px;
+    width: 22px;
+    height: 22px;
     margin-left: 4px;
     padding: 0;
     border: 2px solid #c9520f;
     border-radius: 50%;
     background: #fff6e6;
     color: #0c2342;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 700;
     line-height: 1;
-    vertical-align: 3px;
+    vertical-align: 2px;
     cursor: pointer;
   }
   /* Larger click area than the visible circle */
@@ -418,7 +428,7 @@
   .bb-plan-stop[data-step='5'] .bb-plan-note,
   .bb-plan-stop[data-step='6'] .bb-plan-note {
     top: auto;
-    bottom: calc(100% + 96px);
+    bottom: calc(100% + 78px);
   }
 }
 

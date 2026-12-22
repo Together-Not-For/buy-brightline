@@ -42,7 +42,7 @@ const backupSteps: Step[] = [
     aside: '(our back-up plan)',
     note: (
       <p>
-        Lawmakers sign <a href="/lawmakers">our letter</a> calling for a study on buying
+        Lawmakers sign <a href="/lawmakers">our letter</a> calling for a study of whether the state should buy
         Brightline&apos;s rail.
       </p>
     ),
@@ -75,7 +75,8 @@ const laterSteps: Step[] = [
     title: 'Sign into law',
     note: (
       <p>
-        The bill lands on Governor Byron Donalds&apos; desk for his signature.
+        The bill lands on Governor Byron Donalds&apos; desk. He has 7 days to act on it, or 15 if session has
+        ended.
       </p>
     ),
   },
@@ -171,20 +172,20 @@ export function PlanSection() {
   }
 
   return (
-    <section id="plan" className="bb-sec bg-cream text-deepnavy scroll-mt-20">
+    <section id="plan" className="bb-sec bb-plan-sec bg-cream text-deepnavy scroll-mt-20">
       <div className="bb-wrap">
-        <h2 className="bb-h2 text-center text-flameink">Our Roadmap</h2>
+        <h2 className="bb-h2 text-center text-flameink">Our roadmap</h2>
 
         <div ref={routeRef} className="bb-plan">
-          <svg className="bb-plan-road" viewBox="0 0 1120 655" preserveAspectRatio="none" aria-hidden="true">
+          <svg className="bb-plan-road" viewBox="0 0 1120 480" preserveAspectRatio="none" aria-hidden="true">
             <path
               className="bb-plan-road-backup"
-              d="M436 39H88C-23 39-23 215 88 215H400C470 215 480 245 480 300"
+              d="M440 32H72C-17 32-17 166 72 166H400C465 166 480 186 480 222"
               vectorEffect="non-scaling-stroke"
             />
             <path
               className="bb-plan-road-main"
-              d="M480 39H1010C1150 39 1150 340 1010 340H300C173 340 173 530 300 530H810"
+              d="M480 32H1010C1150 32 1150 256 1010 256H300C212 256 212 388 300 388H810"
               vectorEffect="non-scaling-stroke"
             />
           </svg>
