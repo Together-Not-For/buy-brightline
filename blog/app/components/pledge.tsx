@@ -152,7 +152,7 @@ export default function Pledge({ count }: { count?: number }) {
 
         {/* SMS disclaimer */}
         <p className="sm:col-span-2 text-[13px] leading-relaxed text-white/75">
-          We won't spam. By providing your phone number and checking the box above, you consent to receive recurring SMS/MMS messages from Buy Brightline, a campaign of A Better Florida, including campaign updates, event reminders, calls to action, surveys, and donation requests. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of signing the pledge. Your information will not be rented, sold, or shared.{' '}
+          We won't spam. By providing your phone number and checking the box above, you consent to receive recurring SMS/MMS messages from Buy Brightline, a campaign of A Better Florida, including campaign updates, event reminders, calls to action, surveys, and donation requests. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of signing the pledge. Your information will not be rented, sold, or shared with third parties for their marketing purposes.{' '}
           <a href="/privacy-policy" className="underline text-white">Privacy Policy</a>. <a href="/sms-terms" className="underline text-white">SMS Terms and conditions</a>.
         </p>
 

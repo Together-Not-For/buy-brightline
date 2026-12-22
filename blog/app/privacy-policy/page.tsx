@@ -26,7 +26,7 @@ export default function PrivacyPolicy() {
               Privacy Policy
             </h1>
       <p className="mb-8 italic text-gray-500">
-        Last modified: July 1, 2026
+        Last modified: December 22, 2026
       </p>
  
       <section className="space-y-6 leading-relaxed">
@@ -354,9 +354,7 @@ export default function PrivacyPolicy() {
               correspondence and notifications;
             </li>
             <li>
-              To send you updates, news alerts, promotional emails, messages,
-              communications, discounts, news about our campaign, action
-              reminders, and other information as it becomes relevant;
+              To send you campaign updates, event reminders, calls to action, surveys, and donation requests, and other information as it becomes relevant;
             </li>
             <li>To fulfill any other purpose for which you provide it;</li>
             <li>

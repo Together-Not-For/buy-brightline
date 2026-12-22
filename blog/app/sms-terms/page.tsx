@@ -86,7 +86,7 @@ export default function SMSTerms() {
           </li>
           <li>
             By subscribing, you consent to receive text messages including
-            alerts and updates. Message frequency varies.
+            campaign updates, event reminders, calls to action, surveys, and donation requests. Message frequency varies.
           </li>
           <li>
             By subscribing or otherwise using the service, you acknowledge
