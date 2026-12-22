@@ -13,7 +13,7 @@ type Endorser = {
 const endorsers: Endorser[] = [
   {name: 'Walkable Volusia', url: 'https://walkablevolusia.org', logo: '/Walkable-Volusia-Logo-2.png'},
   {name: 'SunRail Sluts', url: 'https://www.instagram.com/sunrailsluts/', logo: '/SunRail-Sluts-Logo.png'},
-  {name: 'Sunrise Orlando', url: 'https://www.sunriseorlandofl.org/star', logo: '/SunRise-Orlando-Logo.png'}
+  {name: 'Sunrise Orlando', url: 'https://www.sunriseorlandofl.org/star', logo: '/Sunrise-Orlando-Logo.png'}
 
 ]
 
