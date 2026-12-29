@@ -6,8 +6,8 @@ import LawmakerSignon from '../components/signon-letter'
 import { endorsers } from './endorsers'
 
 export const metadata = {
-  title: "Study Sign-on Letter",
-  description: 'Add your name to the lawmaker requesting Senate President Boyd and House Speaker Garrison directing FDOT and OPPAGA to conduct the Brightline rail study.',
+  title: "Sign Letter Requesting OPPAGA Study",
+  description: "Add your name to the letter requesting OPPAGA to study buying Brightline's rail.",
 }
 
 // Empty "Your organization here" tiles fill the wall until it has this many endorsers
@@ -25,14 +25,14 @@ export default function OrganizationsPage() {
       <section className="bb-halftone bb-gutter pt-[clamp(24px,5vw,64px)] pb-[clamp(56px,7vw,96px)] text-center">
         <p className="font-script text-[clamp(36px,5vw,60px)] leading-none -rotate-[4deg]">Sign the letter!</p>
         <h1 className="mt-3.5 font-display font-black uppercase text-[clamp(44px,7.4vw,104px)] leading-[0.92] -rotate-3 [text-shadow:5px_5px_0_#fff]">
-          Asking for a Brightline rail study
+          Asking for a study of Brightline's rail
         </h1>
         <p className="mt-8 mx-auto max-w-[680px] text-[clamp(18px,2vw,22px)] leading-normal">
-          Senate President Boyd and House Speaker Garrison have the authority to direct state agencies to study whether the State of Florida should acquire Brightline's rail assets. Sign this letter to secure the study, if legislation fails to advance.
+          Senate President Boyd and House Speaker Garrison can direct <a href="https://oppaga.fl.gov/">OPPAGA</a> to study whether the State of Florida should acquire Brightline's rail. Sign this letter to support the study if legislation doesn't advance.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-x-4 gap-y-3">
           <a href="#sign-on" className="bb-pill">Sign on</a>
-          <a href="/pdfs/Sign-on-lawmaker-letter.pdf" className="bb-pill bb-pill-ghost">
+          <a href="/pdfs/OPPAGA-study-letter.pdf" className="bb-pill bb-pill-ghost">
             Read the letter
           </a>
         </div>
@@ -48,12 +48,12 @@ export default function OrganizationsPage() {
         </div>
       </section>
 
-      {/* Organizations on board */}
+      {/* Lawmakers on board */}
       <section className="bb-sec bg-cream">
         <div className="bb-wrap">
           <h2 className="bb-h2 text-flameink text-center">Lawmakers on board</h2>
           <p className="mt-5 mx-auto max-w-[620px] text-center text-[clamp(18px,1.6vw,21px)] leading-relaxed">
-            Join the signatories calling for the Brightline rail study.
+            Join the lawmakers calling for an OPPAGA study of Brightline's rail.
           </p>
           <ul className="mt-[clamp(32px,4vw,48px)] grid grid-cols-2 min-[860px]:grid-cols-4 gap-[clamp(12px,2vw,24px)] list-none p-0">
             {endorsers.map((e) => {
